@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Sam's Adventures — Read Aloud</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600&family=Nunito:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f6e6cc;--card:#fffaf1;--ink:#4a3a33;--accent:#b5602f;--soft:#eed6b4;--hl:#ffe8a3}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Nunito,'PingFang TC','Microsoft JhengHei',sans-serif}
+header{text-align:center;padding:36px 16px 8px}
+h1{font-family:Fredoka,sans-serif;font-size:clamp(30px,7vw,46px);margin:0;letter-spacing:.5px}
+.sub{margin:6px 0 2px;font-size:15px;opacity:.8}
+.zh{font-family:'PingFang TC','Apple LiGothic Medium','Microsoft JhengHei',sans-serif;font-size:14px;opacity:.75;margin:0}
+nav{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;padding:16px 16px 0}
+nav a{font-family:Fredoka,sans-serif;text-decoration:none;color:var(--ink);background:var(--card);border:2px solid var(--soft);border-radius:999px;padding:4px 14px}
+main{max-width:760px;margin:0 auto;padding:8px 16px 48px}
+.page{background:var(--card);border-radius:22px;padding:18px;margin:22px 0;box-shadow:0 2px 0 var(--soft)}
+.head{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:12px}
+h2{font-family:Fredoka,sans-serif;margin:0;font-size:22px}
+.all{font:600 15px Fredoka,sans-serif;background:var(--accent);color:#fff;border:0;border-radius:999px;padding:9px 18px;cursor:pointer}
+.all.on{background:var(--ink)}
+img{width:100%;height:auto;border-radius:14px;display:block}
+ol{list-style:none;margin:14px 0 0;padding:0}
+li{display:flex;gap:12px;align-items:flex-start;padding:10px;border-radius:14px;transition:background .2s}
+li.playing{background:var(--hl)}
+li p{margin:0;padding-top:4px}
+.say{flex:none;width:42px;height:42px;border-radius:50%;border:0;background:var(--accent);cursor:pointer;display:grid;place-items:center}
+.say svg{width:20px;height:20px;fill:#fff}
+li.playing .say{background:var(--ink)}
+footer{text-align:center;font-size:13px;opacity:.7;padding:0 16px 32px}
+</style>
+</head>
+<body>
+<header>
+<h1>Sam's Adventures</h1>
+<p class="sub">International Children's Book Day · Read-aloud demo</p>
+<p class="zh">點喇叭聽一段，或按「Read this page」整頁連續播放</p>
+</header>
+<nav><a href="#page1">1</a><a href="#page2">2</a><a href="#page3">3</a><a href="#page4">4</a><a href="#page5">5</a></nav>
+<main>
+<section class="page" id="page1">
+<div class="head"><h2>Page 1</h2><button class="all">Read this page</button></div>
+<img src="img/p1.jpg" alt="Page 1 of Sam's Adventures" loading="eager" width="960" height="1200">
+<ol><li><button class="say" data-src="https://pub-53f20fadeae54598a39a22eb35326575.r2.dev/che-book-day/v1/p1-1.mp3" aria-label="Play"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></button><p>Sam&#x27;s Adventures — with the &#x27;24-&#x27;25 Union Street Charter Fourth Grade</p></li></ol></section>
+<section class="page" id="page2">
+<div class="head"><h2>Page 2</h2><button class="all">Read this page</button></div>
+<img src="img/p2.jpg" alt="Page 2 of Sam's Adventures" loading="lazy" width="960" height="1200">
+<ol><li><button class="say" data-src="https://pub-53f20fadeae54598a39a22eb35326575.r2.dev/che-book-day/v1/p2-1.mp3" aria-label="Play"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></button><p>I got to go home with my good friend Austin. I met his cat Eevee. At first, I didn&#x27;t think Eevee liked me much. It looked like she was thinking, “Who the heck are you?”</p></li><li><button class="say" data-src="https://pub-53f20fadeae54598a39a22eb35326575.r2.dev/che-book-day/v1/p2-2.mp3" aria-label="Play"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></button><p>This is Eevee finally getting used to me. Thank goodness she did not attack me.</p></li><li><button class="say" data-src="https://pub-53f20fadeae54598a39a22eb35326575.r2.dev/che-book-day/v1/p2-3.mp3" aria-label="Play"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></button><p>I&#x27;m playing with Eevee. She likes to attack toys with her claws. I&#x27;m glad that she did not attack me!</p></li></ol></section>
+<section class="page" id="page3">
+<div class="head"><h2>Page 3</h2><button class="all">Read this page</button></div>
+<img src="img/p3.jpg" alt="Page 3 of Sam's Adventures" loading="lazy" width="960" height="1200">
+<ol><li><button class="say" data-src="https://pub-53f20fadeae54598a39a22eb35326575.r2.dev/che-book-day/v1/p3-1.mp3" aria-label="Play"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></button><p>This is me and Austin on the trampoline. I was flying like a god.</p></li><li><button class="say" data-src="https://pub-53f20fadeae54598a39a22eb35326575.r2.dev/che-book-day/v1/p3-2.mp3" aria-label="Play"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></button><p>Austin was trying to see how many eraser he could put on my head. He is so funny!</p></li></ol></section>
+<section class="page" id="page4">
+<div class="head"><h2>Page 4</h2><button class="all">Read this page</button></div>
+<img src="img/p4.jpg" alt="Page 4 of Sam's Adventures" loading="lazy" width="960" height="1200">
+<ol><li><button class="say" data-src="https://pub-53f20fadeae54598a39a22eb35326575.r2.dev/che-book-day/v1/p4-1.mp3" aria-label="Play"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></button><p>Me and Austin explore in the forest. we found cool tall trees. The trees are called redwoods.</p></li><li><button class="say" data-src="https://pub-53f20fadeae54598a39a22eb35326575.r2.dev/che-book-day/v1/p4-2.mp3" aria-label="Play"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></button><p>This is me looking at the redwoods. They were so big that I though they were tree monsters.</p></li></ol></section>
+<section class="page" id="page5">
+<div class="head"><h2>Page 5</h2><button class="all">Read this page</button></div>
+<img src="img/p5.jpg" alt="Page 5 of Sam's Adventures" loading="lazy" width="960" height="1200">
+<ol><li><button class="say" data-src="https://pub-53f20fadeae54598a39a22eb35326575.r2.dev/che-book-day/v1/p5-1.mp3" aria-label="Play"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></button><p>Right now I am watching Harry Potter And The Chamber Of Secrets with Ben. Harry is fighting a basilisk that Tom Riddle summoned. Harry stabbed it and killed it but he got bit when it happened. The basilisk is poisonous but a phoenix cried on Harry&#x27;s arm and he was not poisoned anymore.</p></li><li><button class="say" data-src="https://pub-53f20fadeae54598a39a22eb35326575.r2.dev/che-book-day/v1/p5-2.mp3" aria-label="Play"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></button><p>Here I am eating vanilla ice cream that Ben gave me. It has whip cream and chocolate syrup on top of it. it also has cherry&#x27;s under the whip cream. It tasted delicious. Ben thought that his tasted delicious to.</p></li></ol></section>
+</main>
+<footer>Pages 1–5 of 51 · Written by the Union Street Charter fourth grade. Children's faces are blurred for privacy.</footer>
+<script>
+const audio = new Audio(); let queue = [], cur = null, allBtn = null;
+function clear(){ document.querySelectorAll('li.playing').forEach(l=>l.classList.remove('playing')); if(allBtn){allBtn.classList.remove('on');allBtn.textContent='Read this page';} }
+function play(li){ clear(); cur = li; li.classList.add('playing'); audio.src = li.querySelector('.say').dataset.src; audio.play(); }
+function stop(){ audio.pause(); queue = []; clear(); allBtn = null; cur = null; }
+audio.onended = () => { if(queue.length){ const keep = allBtn; play(queue.shift()); allBtn = keep; if(allBtn){allBtn.classList.add('on');allBtn.textContent='Stop';} } else stop(); };
+document.addEventListener('click', e => {
+  const s = e.target.closest('.say');
+  if(s){ const li = s.closest('li'); if(cur===li && !audio.paused){ stop(); return; } queue=[]; allBtn=null; play(li); return; }
+  const a = e.target.closest('.all');
+  if(a){ if(allBtn===a){ stop(); return; } const lis=[...a.closest('.page').querySelectorAll('li')]; queue = lis.slice(1); play(lis[0]); allBtn=a; a.classList.add('on'); a.textContent='Stop'; }
+});
+</script>
+</body>
+</html>
